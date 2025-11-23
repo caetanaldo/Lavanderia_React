@@ -1,0 +1,61 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #0f4c5c;
+    color: white;
+    border-radius: 5px;
+}
+
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.menu{
+    display: flex;
+    gap: 20px;
+}
+
+.menu li{
+    cursor: pointer;
+    list-style: none;
+}
+
+/* Hamburguer */
+.hamburger{
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.hamburger span{
+    width: 28px;
+    height: 3px;
+    background: white;
+}
+
+/* Mobile */
+@media (max-width: 700px){
+    .menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        right: 20px;
+        top: 60px;
+        background: #2b89a0;
+        padding: 15px;
+        border-radius: 8px;
+        gap: 15px;
+    }
+
+    .menu.open{
+        display: flex;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
